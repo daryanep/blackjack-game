@@ -1,27 +1,152 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>daryan. | BlackJack</title>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/var.css" />
-    <link rel="stylesheet" href="css/base.css" />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <header class="header">
-      <nav class="navbar">
-        <span class="logo">daryan.</span>
-        <ul class="nav-menu">
-          <li><a class="btn-navbar" href="index.html">Back</a></li>
-        </ul>
-      </nav>
-    </header>
+  <title>daryan. | BlackJack</title>
 
-    <!-- JAVASCRIPT -->
-    <script src="js/main.js"></script>
-  </body>
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/var.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- =====================
+       HEADER
+  ====================== -->
+
+  <header class="header">
+    <nav class="navbar">
+
+      <span class="logo">
+        daryan.
+      </span>
+
+      <a href="index.html" class="btn-back">
+        Back
+      </a>
+
+    </nav>
+  </header>
+
+  <!-- =====================
+       GAME TABLE
+  ====================== -->
+
+  <main class="game-page">
+
+    <div class="game-board">
+
+      <!-- DEALER -->
+
+      <section class="dealer-section">
+
+        <h2 class="section-title">
+          Dealer
+        </h2>
+
+        <div
+          class="cards-container"
+          id="dealerCards"
+        >
+
+          <!-- JS Generate -->
+
+        </div>
+
+        <p
+          class="score"
+          id="dealerScore"
+        >
+          Score: ?
+        </p>
+
+      </section>
+
+      <!-- STATUS -->
+
+      <section class="status-section">
+
+        <h1
+          class="game-status"
+          id="gameStatus"
+        >
+          Press Start
+        </h1>
+
+      </section>
+
+      <!-- PLAYER -->
+
+      <section class="player-section">
+
+        <h2 class="section-title">
+          Player
+        </h2>
+
+        <div
+          class="cards-container"
+          id="playerCards"
+        >
+
+          <!-- JS Generate -->
+
+        </div>
+
+        <p
+          class="score"
+          id="playerScore"
+        >
+          Score: 0
+        </p>
+
+      </section>
+
+      <!-- CONTROLS -->
+
+      <section class="controls-section">
+
+        <button
+          id="startBtn"
+          class="game-btn start-btn"
+        >
+          Start
+        </button>
+
+        <button
+          id="hitBtn"
+          class="game-btn hit-btn"
+        >
+          Hit
+        </button>
+
+        <button
+          id="standBtn"
+          class="game-btn stand-btn"
+        >
+          Stand
+        </button>
+
+        <button
+          id="restartBtn"
+          class="game-btn restart-btn"
+        >
+          Restart
+        </button>
+
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- JS -->
+
+  <script src="js/main.js"></script>
+
+</body>
 </html>

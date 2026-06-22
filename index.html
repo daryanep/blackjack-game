@@ -1,62 +1,98 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>daryan. | BlackJack</title>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/var.css" />
-    <link rel="stylesheet" href="css/base.css" />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <header class="header">
-      <nav class="navbar">
-        <span class="logo">daryan.</span>
-        <!-- <ul class="nav-menu">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Home</a></li>
-        </ul> -->
-      </nav>
-    </header>
+  <title>daryan. | BlackJack</title>
 
-    <main>
-      <section class="section" id="menu">
-        <div class="container">
-          
-          <div>
-            <div class="menu-container">
-              <div>
-								<p class="title">BlackJack!</p>
-                <a href="game.html" class="btn-menu">Play</a>
-                <a href="#" class="btn-menu">Setting</a>
-                <a href="#" class="btn-menu">Rules</a>
-								<a href="#" class="btn-menu">About</a>
-              </div>
-            </div>
-            <div class="hero">
-              <div class="hero-card">
-                <img
-                  src="assets/images/joker/Joker.png"
-                  alt="joker.png"
-                  class="hero-img1"
-                />
-                <img
-                  src="assets/images/backcard/Cardback_2.png"
-                  alt="backcard.png"
-                  class="hero-img2"
-                />
-              </div>
-            </div>
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/var.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- =====================
+       HEADER
+  ====================== -->
+
+  <header class="header">
+    <nav class="navbar">
+      <span class="logo">daryan.</span>
+    </nav>
+  </header>
+
+  <!-- =====================
+       MAIN MENU
+  ====================== -->
+
+  <main>
+
+    <section class="hero-section">
+
+      <div class="container hero-container">
+
+        <!-- LEFT -->
+
+        <div class="hero-content">
+
+          <span class="subtitle">
+            Classic Casino Experience
+          </span>
+
+          <h1 class="hero-title">
+            BLACKJACK
+          </h1>
+
+          <p class="hero-description">
+            Beat the dealer, reach 21, and test your luck.
+            Built using HTML, CSS and JavaScript.
+          </p>
+
+          <div class="hero-buttons">
+
+            <a href="game.html" class="btn btn-primary">
+              Play Game
+            </a>
+
+            <button class="btn btn-secondary">
+              Rules
+            </button>
+
+            <button class="btn btn-secondary">
+              About
+            </button>
+
           </div>
-        </div>
-      </section>
-    </main>
 
-    <!-- JAVASCRIPT -->
-    <script src="js/main.js"></script>
-  </body>
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="hero-cards">
+
+          <img
+            src="assets/images/joker/Joker.png"
+            alt="Joker Card"
+            class="card card-front"
+          >
+
+          <img
+            src="assets/images/backcard/Cardback_2.png"
+            alt="Card Back"
+            class="card card-back"
+          >
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
 </html>
