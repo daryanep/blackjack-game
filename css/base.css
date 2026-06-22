@@ -1,0 +1,35 @@
+@import url(var.css);
+
+/* 
+============================================================
+BASE
+============================================================
+*/
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid var(--accent-color);
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: "MainFont";
+    color: var(--text-color);
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    font-size: inherit;
+    font-family: inherit;
+    text-decoration: none;
+}

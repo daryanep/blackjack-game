@@ -1,0 +1,149 @@
+/* 
+============================================================
+LAYOUT
+============================================================
+*/
+
+.container {
+    width: min(100% - 4rem, 1220px);
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.container div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+section {
+    margin: 2rem 0;
+}
+
+.navbar {
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 40px;
+    margin-inline: 2rem;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.menu-container div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+
+/* 
+============================================================
+STYLE
+============================================================
+*/
+
+.title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.btn-menu {
+    transition: var(--transition);
+    font-size: 2rem;
+}
+
+.btn-menu:hover {
+    transition: var(--transition);
+    transform: translateY(-2px);
+}
+
+.btn-menu:active {
+    transition: var(--transition);
+    transform: translateY(0px);
+}
+
+.btn-navbar {
+    transition: var(--transition);
+    padding: 2px 5px;
+}
+
+.btn-navbar:hover {
+    transition: var(--transition);
+    background-color: rgb(255, 255, 255, 0.2);
+}
+
+.btn-navbar:active {
+    transition: var(--transition);
+}
+
+.hero-card {
+    inset: 0;
+    max-width: 100%;
+}
+
+.hero-card img {
+    width: 200px;
+    image-rendering: pixelated;
+}
+
+.hero-card img {
+    transition: var(--transition);
+    transform: rotate(0deg);
+}
+
+.hero-card img:hover {
+    transition: var(--transition);
+    transform: rotate(-10deg);
+}
+
+.hero-card img:active {
+    transition: var(--transition);
+    transform: scale(110%) rotate(-10deg);
+}
+
+.hero-img1 {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-img2 {
+    position: relative;
+    left: -80px;
+    z-index: 2;
+}
+
+/* 
+============================================================
+RESPONSIVE
+============================================================
+*/
+
+@media screen and (max-width: 650px) {
+    .hero-card img {
+        transform: rotate(-10deg);
+    }
+
+    .hero-img2 {
+        left: 0;
+    }
+
+    .btn-menu {
+        margin-block: 10px;
+    }
+
+    .menu-container div {
+        margin-right: 3rem;
+    }
+}
